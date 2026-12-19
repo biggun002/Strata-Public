@@ -200,7 +200,7 @@
                     target="_blank">Get it on Google Play</a>
                 <a href="manual.html" class="btn secondary">User Manual</a>
             </div>
-            <span class="version-pill">v2.8.0</span>
+            <span class="version-pill">v3.0.0</span>
         </header>
 
         <section id="features">
@@ -213,6 +213,8 @@
                     Stereo) to specific tracks.</li>
                 <li><strong>Creative Effects:</strong> Per-track Reverb and Delay to shape your sound.</li>
                 <li><strong>Live Performance Tools:</strong> Quantized Mute, Undo/Redo, and Input Monitoring.</li>
+                <li><strong>Live FX Panel:</strong> Punch in performance effects — filters, echoes, reverb,
+                    stutter and more — with latching pads or an XY surface, MIDI/key mappable.</li>
             </ul>
         </section>
 
@@ -221,6 +223,38 @@
                 <summary>What's New</summary>
 
                 <details open>
+                <summary>Version 3.0.0</summary>
+                <p class="group">New Features</p>
+                <ul>
+                    <li>Live FX panel — an expandable performance strip at the bottom of the main
+                        screen. Pads mode: one-touch effect pads — quick tap latches the effect, hold
+                        keeps it momentary, touch another pad of the same family to morph. Grid mode:
+                        XY touch control of any effect, with per-effect position memory.</li>
+                    <li>15 punch-in effects, 26 pads: Filter (low/mid/high), Echo (1/4, 1/2, 1/8,
+                        1/16 and dotted-1/8 of the loop), Ping-Pong Echo, Reverb (hall, room, dark
+                        hall), Duck, Drive, Phaser, Flanger, Crush, Tremolo, Octave (sub), Gate,
+                        AutoFilter, Brake and Stutter.</li>
+                    <li>Panel customization: gear icon in the panel — reorder pads by dragging, hide
+                        effects you don't use, choose pad column count.</li>
+                    <li>Controller mapping for FX pads: every pad can be assigned to a MIDI note,
+                        MIDI CC, keyboard key or gamepad button (Settings → Controller → Live FX
+                        Pads), with the same latch/momentary behavior as on-screen touches.</li>
+                </ul>
+                <p class="group">Improvements</p>
+                <ul>
+                    <li>Much lower UI CPU/battery use: the app no longer redraws continuously while
+                        idle, and playback visuals are smoother under load.</li>
+                </ul>
+                <p class="group">Bug Fixes</p>
+                <ul>
+                    <li>Fixed keyboard and gamepad-button controller assignment never working inside
+                        the settings dialog (only MIDI devices could be assigned).</li>
+                    <li>Fixed settings tab taps sometimes being ignored while the tab strip was
+                        still scrolling.</li>
+                </ul>
+            </details>
+
+            <details>
                 <summary>Version 2.8.0</summary>
                 <p class="group">New Features</p>
                 <ul>
