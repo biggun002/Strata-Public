@@ -267,8 +267,8 @@
         </header>
 
         <div class="version-bar">
-            <span><strong>Manual</strong> v1.0</span>
-            <span><strong>Covers app</strong> v2.8.0</span>
+            <span><strong>Manual</strong> v1.1</span>
+            <span><strong>Covers app</strong> v3.0.0</span>
             <span><a href="https://play.google.com/store/apps/details?id=com.any.th.strata_live_loop">Get the latest version on Google Play</a></span>
         </div>
 
@@ -283,6 +283,7 @@
                 <li><a href="#track-menu">Track Menu</a></li>
                 <li><a href="#metronome">Metronome</a></li>
                 <li><a href="#bar-settings">Bar Settings</a></li>
+                <li><a href="#live-fx">Live FX Panel</a></li>
                 <li><a href="#effects">Audio Effects</a></li>
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="#performance-recording">Performance Recording</a></li>
@@ -541,8 +542,77 @@
             </ul>
         </section>
 
+        <section id="live-fx">
+            <h2>9. Live FX Panel</h2>
+            <p>The <strong>LIVE</strong> strip at the bottom of the main screen opens the punch-in
+                panel &mdash; performance effects applied to the whole mix, played by touch while your
+                loops run. Tap the strip to expand the panel and tap it again to close. Engaged
+                effects keep running while the panel is closed, so you can punch in and fold the
+                panel away.</p>
+
+            <h3>Pads mode</h3>
+            <figure class="phone">
+                <img src="images/manual/live-pads.png" alt="Live FX panel in Pads mode">
+            </figure>
+            <ol class="legend">
+                <li><strong>Mode switch</strong> &mdash; Pads or Grid. The panel reopens in the mode
+                    you last used.</li>
+                <li><strong>Panel settings</strong> &mdash; visibility, ordering and layout
+                    (see <em>Panel customization</em> below).</li>
+                <li><strong>Effect pads</strong> &mdash; one per preset. A <em>quick tap</em> latches
+                    the effect on and a second tap releases it; <em>touch and hold</em> is momentary,
+                    releasing when your finger lifts. Touching another pad of the same family (say a
+                    different Echo division) morphs the running effect instead of cutting it.</li>
+            </ol>
+            <p>The 26 pads cover 15 effects: Filter (low/mid/high), Echo (1/4, 1/2, 1/8, 1/16 and
+                dotted-1/8 of the loop), Ping-Pong Echo, Reverb (hall, room, dark hall), Duck, Drive,
+                Phaser, Flanger, Crush, Tremolo, Octave (sub), Gate, AutoFilter, Brake and Stutter
+                (1/2&ndash;1/16). Time-based divisions follow the loop length. Gate, Tremolo and
+                AutoFilter lock their phase to the loop, so chops and sweeps land on the same beat
+                positions every time you punch in.</p>
+
+            <h3>Grid mode</h3>
+            <figure class="phone">
+                <img src="images/manual/live-grid.png" alt="Live FX panel in Grid mode">
+            </figure>
+            <ol class="legend" start="4">
+                <li><strong>Effect chips</strong> &mdash; choose which effect the surface controls;
+                    scroll the row sideways for more.</li>
+                <li><strong>XY surface</strong> &mdash; touch engages the effect at that position
+                    immediately; drag to sweep both axes continuously. The two parameters appear
+                    under the surface (here <em>cutoff</em> / <em>emphasis</em>). Each effect
+                    remembers its last position separately.</li>
+                <li><strong>Position readout</strong> &mdash; the current X/Y percentages.</li>
+                <li><strong>Freeze</strong> &mdash; when on, lifting your finger keeps the final
+                    position engaged; when off, release disengages. There is no tap-to-latch here,
+                    so short expressive swipes never latch accidentally.</li>
+            </ol>
+            <p>Axis meanings by effect &mdash; X/Y: Filter <em>cutoff/emphasis</em>, Echo and
+                Ping-Pong <em>time/feedback</em>, Reverb <em>size/wet</em>, Duck <em>depth/release</em>,
+                Drive <em>drive/tone</em>, Phaser and Flanger <em>rate/depth</em>, Crush
+                <em>bits/downsample</em>, Tremolo <em>rate/depth</em>, Octave <em>octave/dry cut</em>,
+                Gate <em>rate/duty</em>, AutoFilter <em>rate/sweep</em>, Brake <em>depth/ramp</em>,
+                Stutter <em>slice/decay</em>.</p>
+
+            <h3>Panel customization</h3>
+            <figure class="phone">
+                <img src="images/manual/live-settings.png" alt="Live FX panel settings">
+            </figure>
+            <ol class="legend" start="8">
+                <li><strong>Drag handles</strong> &mdash; reorder pads (and Grid effects) by
+                    dragging.</li>
+                <li><strong>Visibility eyes</strong> &mdash; hide pads you don't use; hidden rows dim
+                    and can be brought back any time. At least one pad must stay visible.</li>
+            </ol>
+            <p>Below the pad list, a <strong>columns</strong> option lays the pad grid out in 2, 3 or
+                4 columns or automatic, and <em>Reset to defaults</em> restores the original layout.
+                Ordering and visibility persist across restarts.</p>
+            <p>Every pad can also be driven from a MIDI controller, keyboard or gamepad &mdash;
+                see <a href="#settings">Settings &rarr; Controller &rarr; Live FX Pads</a>.</p>
+        </section>
+
         <section id="effects">
-            <h2>9. Audio Effects</h2>
+            <h2>10. Audio Effects</h2>
             <figure class="phone">
                 <img src="images/manual/dialog-fx.png" alt="Audio FX dialog">
             </figure>
@@ -560,7 +630,7 @@
         </section>
 
         <section id="projects">
-            <h2>10. Projects</h2>
+            <h2>11. Projects</h2>
             <figure class="phone">
                 <img src="images/manual/dialog-project.png" alt="Project dialog">
             </figure>
@@ -575,7 +645,7 @@
         </section>
 
         <section id="performance-recording">
-            <h2>11. Performance Recording</h2>
+            <h2>12. Performance Recording</h2>
             <p>The red <strong>Record</strong> button in the top bar captures your live performance to a
                 file &mdash; separate from loop recording.</p>
             <ul>
@@ -589,7 +659,7 @@
         </section>
 
         <section id="settings">
-            <h2>12. Settings</h2>
+            <h2>13. Settings</h2>
             <p>Five tabs &mdash; <strong>General</strong>, <strong>Recording</strong>,
                 <strong>Track</strong>, <strong>Controller</strong>, <strong>About</strong>. The dialog
                 reopens on the last-used tab, at the same scroll position.</p>
@@ -702,6 +772,10 @@
                     <img src="images/manual/settings-controller-enabled.png" alt="Settings - Controller enabled, mapping panel">
                     <figcaption><strong>Controller enabled</strong></figcaption>
                 </figure>
+                <figure class="phone">
+                    <img src="images/manual/settings-controller-pads.png" alt="Settings - Controller, Live FX Pads assignment">
+                    <figcaption><strong>Live FX pad assignment</strong></figcaption>
+                </figure>
             </div>
             <ul>
                 <li><strong>Enable Controller</strong> &mdash; master switch for MIDI controllers
@@ -718,6 +792,9 @@
                 <li><strong>Button Mappings</strong> &mdash; tap an action to assign a key/pad,
                     long-press to clear. Assignable: Record, Mute, Solo, FX&nbsp;On/Off, Clear, Undo,
                     Redo, and Overdub Volume (or Up/Down).</li>
+                <li><strong>Live FX Pads</strong> &mdash; every punch-in pad of the
+                    <a href="#live-fx">Live FX panel</a> can be assigned the same way; presses mirror
+                    the on-screen gestures (quick press latches, hold is momentary).</li>
                 <li><strong>Presets</strong> &mdash; save the current mapping under a name; reload or
                     delete presets from the dropdown.</li>
             </ul>
@@ -734,7 +811,7 @@
         </section>
 
         <section id="help">
-            <h2>13. Help &amp; Tutorial</h2>
+            <h2>14. Help &amp; Tutorial</h2>
             <figure class="phone">
                 <img src="images/manual/dialog-tutorial.png" alt="Tutorial dialog">
             </figure>
@@ -743,10 +820,20 @@
         </section>
 
         <section id="changelog">
-            <h2>14. Manual Changelog</h2>
+            <h2>15. Manual Changelog</h2>
             <p>Each app release updates this manual. Entries below link new UI to the section that
                 documents it.</p>
 
+            <div class="changelog-ver" id="v3-0-0">
+                <h3>v1.1 &mdash; covers app 3.0.0</h3>
+                <ul>
+                    <li>New section: <a href="#live-fx">Live FX Panel</a> &mdash; punch-in effects,
+                        Pads/Grid modes and panel customization.</li>
+                    <li><a href="#settings">Settings</a>: Controller tab documents Live FX pad
+                        assignment.</li>
+                    <li>Main-screen screenshots re-captured &mdash; they now show the LIVE strip.</li>
+                </ul>
+            </div>
             <div class="changelog-ver" id="v2-8-0">
                 <h3>v1.0 &mdash; covers app 2.8.0</h3>
                 <ul>
@@ -756,7 +843,7 @@
         </section>
 
         <footer>
-            <p>Manual v1.0 &middot; for Strata Live Loop 2.8.0 &middot;
+            <p>Manual v1.1 &middot; for Strata Live Loop 3.0.0 &middot;
                 <a href="index.html">Back to home</a></p>
         </footer>
     </div>
